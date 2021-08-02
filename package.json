@@ -38,9 +38,9 @@
   },
   "scripts": {
     "dist": "rc-tools run dist",
-    "build": "rc-tools run build",
+    "build": "node init && rc-tools run build",
     "gh-pages": "rc-tools run gh-pages",
-    "start": "rc-tools run server",
+    "start": "node init && rc-tools run server",
     "compile": "rc-tools run compile --babel-runtime",
     "pub": "rc-tools run pub --babel-runtime",
     "lint": "rc-tools run lint --fix",
@@ -54,7 +54,7 @@
   },
   "devDependencies": {
     "@types/react": "^16.0.0",
-    "antd": "^3.6.0",
+    "antd": "^4.16.10",
     "core-js": "^2.5.1",
     "expect.js": "0.3.x",
     "precommit-hook": "^3.0.0",
